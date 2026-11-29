@@ -1,13 +1,5 @@
 # cards without narration (text + timer fallback in the app)
-snelweg-02
-snelweg-03
-snelweg-04
-snelweg-05
-snelweg-06
 snelweg-07
-snelweg-08
-snelweg-09
-snelweg-10
 erf-01
 erf-02
 erf-03
