@@ -17,7 +17,13 @@ def whisper():
         from faster_whisper import WhisperModel
         # float32 on purpose: int8 / int8_float32 kernels return multilingual garbage on this box's CPU
         # (found 2026-11-21: every clip scored ~0). Override with RW_WHISPER_CT only after re-checking the good clips.
-        _m = WhisperModel("large-v3-turbo", device="cpu", compute_type=os.environ.get('RW_WHISPER_CT', 'float32'), cpu_threads=4)
+        ct = os.environ.get('RW_WHISPER_CT', 'float32')
+        kwargs = dict(device="cpu", compute_type=ct, cpu_threads=4)
+        # Prefer the local cache so a Hugging Face rate limit or missing token cannot abort the daily run.
+        try:
+            _m = WhisperModel("large-v3-turbo", local_files_only=True, **kwargs)
+        except Exception:
+            _m = WhisperModel("large-v3-turbo", **kwargs)
     return _m
 def load(f):
     b = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], capture_output=True).stdout
