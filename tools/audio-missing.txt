@@ -1,15 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-snelweg-07
-erf-01
-erf-02
-erf-03
-erf-04
-erf-05
-erf-06
-erf-07
-erf-08
-erf-09
-overweg-01
 overweg-02
 overweg-03
 overweg-04
@@ -210,3 +199,5 @@ aanh-10
 # low Whisper match (kept, check by ear)
 snel-03
 snel-05
+erf-02
+overweg-01
