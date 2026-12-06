@@ -1,15 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-overweg-02
-overweg-03
-overweg-04
-overweg-05
-overweg-06
-overweg-07
-overweg-08
-overweg-09
-overweg-10
-kwets-01
-kwets-02
 kwets-03
 kwets-04
 kwets-05
