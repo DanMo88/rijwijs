@@ -1,12 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-kwets-03
-kwets-04
-kwets-05
-kwets-06
-kwets-07
-kwets-08
-kwets-09
-kwets-10
 afstand-01
 afstand-02
 afstand-03

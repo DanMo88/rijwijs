@@ -2,57 +2,57 @@
 "vk-01": {
 "h": "12141c72ca60fefc5d4450d95faf8762",
 "v": 4,
-"sim": 1
+"sim": 1.0
 },
 "vk-02": {
 "h": "b3392f0a6402302c7b8b3bd2c6f1c7c0",
 "v": 4,
-"sim": 1
+"sim": 1.0
 },
 "vk-03": {
 "h": "7fafcccea10c243a04df0f38ba5685e2",
 "v": 4,
-"sim": 1
+"sim": 1.0
 },
 "vk-04": {
 "h": "d28f1b2a1dd0e82bb3692094b29bac30",
 "v": 4,
-"sim": 1
+"sim": 1.0
 },
 "vk-05": {
 "h": "a61aa59e2866bbc229bb7c48abe2e2bf",
 "v": 4,
-"sim": 1
+"sim": 1.0
 },
 "vk-06": {
 "h": "ec2e727617333970ffa9d43d83288aac",
 "v": 4,
-"sim": 1
+"sim": 1.0
 },
 "vk-07": {
 "h": "4ce20c4fd9e8a45ac3fb406c84b9cb9c",
 "v": 4,
-"sim": 1
+"sim": 1.0
 },
 "vk-08": {
 "h": "6eb06ec3ebadb87f70d753764db58969",
 "v": 4,
-"sim": 1
+"sim": 1.0
 },
 "vk-09": {
 "h": "f4356f24805a6a97d8a37452e4a3d31c",
 "v": 4,
-"sim": 1
+"sim": 1.0
 },
 "vk-10": {
 "h": "3ae4f8b404999eacf96b0df21207898f",
 "v": 4,
-"sim": 1
+"sim": 1.0
 },
 "vk-11": {
 "h": "588ce406dbdeb6d6970226bf0113d0f2",
 "v": 4,
-"sim": 1
+"sim": 1.0
 },
 "plaats-01": {
 "h": "e3c96295aed9d373aff9946021cee77e",
@@ -548,5 +548,45 @@
 "h": "e9763a04c5e535eeb7572b19c5d2f67f",
 "v": 22,
 "sim": 0.88
+},
+"kwets-03": {
+"h": "53bc038c1d348bbc9affca2d0ec2b63f",
+"v": 23,
+"sim": 0.9
+},
+"kwets-04": {
+"h": "6a0caa6eda1eaabe862776261e7228bb",
+"v": 23,
+"sim": 0.91
+},
+"kwets-05": {
+"h": "8c9d8d234886623ffb1ddfeefe83d3ff",
+"v": 23,
+"sim": 0.85
+},
+"kwets-06": {
+"h": "5ef2b2c91bfafcdc9aeebf07ae04d2f9",
+"v": 23,
+"sim": 0.95
+},
+"kwets-07": {
+"h": "30392c1a9321524e6f0e65c06dfc89ab",
+"v": 23,
+"sim": 0.73
+},
+"kwets-08": {
+"h": "31b9c8845d7f0835e7be39ebaf120a0a",
+"v": 23,
+"sim": 0.81
+},
+"kwets-09": {
+"h": "1b9ba3132b886634a2b2c9c05053329e",
+"v": 23,
+"sim": 0.9
+},
+"kwets-10": {
+"h": "e3c472fedeb6dc08ed78bf4f4e0e1856",
+"v": 23,
+"sim": 0.92
 }
 }
