@@ -588,5 +588,45 @@
 "h": "e3c472fedeb6dc08ed78bf4f4e0e1856",
 "v": 23,
 "sim": 0.92
+},
+"afstand-01": {
+"h": "24870ad57f33d5a3357cff67fe85e49d",
+"v": 24,
+"sim": 0.83
+},
+"afstand-02": {
+"h": "5323324b03643f714e588b2e4aeaa2a1",
+"v": 24,
+"sim": 0.86
+},
+"afstand-03": {
+"h": "8d2f6f2407df30429c80c3d188e483f2",
+"v": 24,
+"sim": 0.56
+},
+"afstand-04": {
+"h": "b630892ae66f6f8eefed9acb18edddfa",
+"v": 24,
+"sim": 0.87
+},
+"afstand-05": {
+"h": "4a4547633c00dc4b5868a20fbabeb84b",
+"v": 24,
+"sim": 0.92
+},
+"afstand-06": {
+"h": "11e82260f6a5295d4cdbcc33543d775a",
+"v": 24,
+"sim": 0.86
+},
+"afstand-07": {
+"h": "93d0b21abed71b51cb5c785aba0dee30",
+"v": 24,
+"sim": 0.88
+},
+"afstand-08": {
+"h": "5148a44594339c5a8c1ac7887e966746",
+"v": 24,
+"sim": 0.92
 }
 }

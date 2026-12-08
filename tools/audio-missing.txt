@@ -1,12 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-afstand-01
-afstand-02
-afstand-03
-afstand-04
-afstand-05
-afstand-06
-afstand-07
-afstand-08
 afstand-09
 afstand-10
 zicht-01
@@ -182,3 +174,4 @@ snel-03
 snel-05
 erf-02
 overweg-01
+afstand-03
