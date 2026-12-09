@@ -1,6 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-afstand-09
-afstand-10
 zicht-01
 zicht-02
 zicht-03
