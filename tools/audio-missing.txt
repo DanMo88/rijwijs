@@ -1,15 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-zicht-01
-zicht-02
-zicht-03
-zicht-04
-zicht-05
-zicht-06
-zicht-07
-zicht-08
-zicht-09
-zicht-10
-gevaar-01
 gevaar-02
 gevaar-03
 gevaar-04
