@@ -1,13 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-gevaar-02
-gevaar-03
-gevaar-04
-gevaar-05
-gevaar-06
-gevaar-07
-gevaar-08
-gevaar-09
-pech-01
 pech-02
 pech-03
 pech-04

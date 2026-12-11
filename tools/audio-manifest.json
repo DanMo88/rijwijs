@@ -693,5 +693,50 @@
 "h": "4571d64f6b315400cb0a7a42b77c77ec",
 "v": 26,
 "sim": 0.88
+},
+"gevaar-02": {
+"h": "83dc9f658b590fa0eec467fd20fc70d4",
+"v": 27,
+"sim": 0.89
+},
+"gevaar-03": {
+"h": "e0986079d246779e3b0d28e9c9fb52c5",
+"v": 27,
+"sim": 0.92
+},
+"gevaar-04": {
+"h": "5cb419e25907f612f161f973df7e6c60",
+"v": 27,
+"sim": 0.86
+},
+"gevaar-05": {
+"h": "24f1c80faf8b901e78c56dd52ab38bc9",
+"v": 27,
+"sim": 0.87
+},
+"gevaar-06": {
+"h": "a5a19e718c7a3620085a85d1bcfbab62",
+"v": 27,
+"sim": 0.82
+},
+"gevaar-07": {
+"h": "144015c2eba28ecb2d2e655cacfed37d",
+"v": 27,
+"sim": 0.95
+},
+"gevaar-08": {
+"h": "1a6e420ada7ede5cddf6bbc039bfc908",
+"v": 27,
+"sim": 0.91
+},
+"gevaar-09": {
+"h": "477d9d08a417ffa620ac2ded057d0fc6",
+"v": 27,
+"sim": 0.93
+},
+"pech-01": {
+"h": "c346769286590e25e35c9bfbe4b93e96",
+"v": 27,
+"sim": 0.96
 }
 }
