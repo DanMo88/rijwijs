@@ -1,20 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-pech-02
-pech-03
-pech-04
-pech-05
-pech-06
-pech-07
-pech-08
-pech-09
-waarsch-01
-waarsch-02
-waarsch-03
-waarsch-04
-waarsch-05
-waarsch-06
-waarsch-07
-waarsch-08
 verbod-01
 verbod-02
 verbod-03
@@ -153,3 +137,7 @@ snel-05
 erf-02
 overweg-01
 afstand-03
+waarsch-03
+waarsch-05
+waarsch-06
+waarsch-07
