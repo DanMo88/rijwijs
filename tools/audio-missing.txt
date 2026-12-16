@@ -1,17 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-verbod-01
-verbod-02
-verbod-03
-verbod-04
-verbod-05
-verbod-06
-verbod-07
-verbod-08
-verbod-09
-aanwijs-01
-aanwijs-02
-aanwijs-03
-aanwijs-04
 aanwijs-05
 aanwijs-06
 aanwijs-07
@@ -141,3 +128,4 @@ waarsch-03
 waarsch-05
 waarsch-06
 waarsch-07
+aanwijs-02
