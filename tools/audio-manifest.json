@@ -883,5 +883,65 @@
 "h": "3a7979a90e4509678e52b0255dbbfcea",
 "v": 29,
 "sim": 0.74
+},
+"aanwijs-05": {
+"h": "dfb842ae7388f45eab8d817a2f36afdd",
+"v": 30,
+"sim": 0.68
+},
+"aanwijs-06": {
+"h": "d353c74141be5e9128bb3bc04ef43ba8",
+"v": 30,
+"sim": 0.8
+},
+"aanwijs-07": {
+"h": "77a0fbd3ae691a43ecacb9f7df3c3418",
+"v": 30,
+"sim": 0.92
+},
+"aanwijs-08": {
+"h": "9ccfd8430180b376366a18b30c249984",
+"v": 30,
+"sim": 0.87
+},
+"lichten-01": {
+"h": "8506f93f61bd66209e211957f10013ba",
+"v": 30,
+"sim": 0.88
+},
+"lichten-02": {
+"h": "d31c404263995774d4ca3caa2da9ed9b",
+"v": 30,
+"sim": 0.85
+},
+"lichten-03": {
+"h": "8ad790f1b468c598c812f790f9da142a",
+"v": 30,
+"sim": 0.96
+},
+"lichten-04": {
+"h": "11d37c5f846df24deddab78e4f56ac24",
+"v": 30,
+"sim": 0.9
+},
+"lichten-05": {
+"h": "3e57b7c7fa21d0c8145806753ffe1a66",
+"v": 30,
+"sim": 0.87
+},
+"lichten-06": {
+"h": "5fd56c20e3f34d9b7f0979d4351c7b3a",
+"v": 30,
+"sim": 0.92
+},
+"lichten-07": {
+"h": "f8152ba3b8f1bfbc06fc7bf812d2090b",
+"v": 30,
+"sim": 0.96
+},
+"lichten-08": {
+"h": "d6353ff0591b24dbd5b1d5210d98e292",
+"v": 30,
+"sim": 0.96
 }
 }

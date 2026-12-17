@@ -1,16 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-aanwijs-05
-aanwijs-06
-aanwijs-07
-aanwijs-08
-lichten-01
-lichten-02
-lichten-03
-lichten-04
-lichten-05
-lichten-06
-lichten-07
-lichten-08
 lichten-09
 lichten-10
 alcohol-01
@@ -129,3 +117,4 @@ waarsch-05
 waarsch-06
 waarsch-07
 aanwijs-02
+aanwijs-05
