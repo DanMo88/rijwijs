@@ -1,16 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-lichten-09
-lichten-10
-alcohol-01
-alcohol-02
-alcohol-03
-alcohol-04
-alcohol-05
-alcohol-06
-alcohol-07
-alcohol-08
-afleid-01
-afleid-02
 afleid-03
 afleid-04
 afleid-05
