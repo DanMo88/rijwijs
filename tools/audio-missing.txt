@@ -1,15 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-afleid-03
-afleid-04
-afleid-05
-afleid-06
-afleid-07
-adas1-01
-adas1-02
-adas1-03
-adas1-04
-adas1-05
-adas1-06
 adas1-07
 adas1-08
 adas2-01
