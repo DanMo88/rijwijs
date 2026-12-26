@@ -1,18 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-adas1-07
-adas1-08
-adas2-01
-adas2-02
-adas2-03
-adas2-04
-adas2-05
-adas2-06
-adas2-07
-adas2-08
-milieu-01
-milieu-02
-milieu-03
-milieu-04
 milieu-05
 milieu-06
 milieu-07
