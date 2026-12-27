@@ -1,14 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-milieu-05
-milieu-06
-milieu-07
-milieu-08
-rijbew-01
-rijbew-02
-rijbew-03
-rijbew-04
-rijbew-05
-rijbew-06
 rijbew-07
 rijbew-08
 papier-01
