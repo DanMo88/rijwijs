@@ -1,15 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-rijbew-07
-rijbew-08
-papier-01
-papier-02
-papier-03
-papier-04
-papier-05
-papier-06
-papier-07
-papier-08
-gordel-01
 gordel-02
 gordel-03
 gordel-04

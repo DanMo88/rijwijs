@@ -1178,5 +1178,60 @@
 "h": "6137a90ad7d1509ab98113632b581832",
 "v": 34,
 "sim": 0.82
+},
+"rijbew-07": {
+"h": "5f2f165b7faeedde648b8a068115823e",
+"v": 35,
+"sim": 0.85
+},
+"rijbew-08": {
+"h": "7fa1892465a71771580527eb62b5bfc8",
+"v": 35,
+"sim": 0.88
+},
+"papier-01": {
+"h": "07b30faa96b5f72fb22a588e4e2fb527",
+"v": 35,
+"sim": 0.86
+},
+"papier-02": {
+"h": "41e5f720de674e3794f14e5fbd23dd42",
+"v": 35,
+"sim": 0.86
+},
+"papier-03": {
+"h": "b46c0ffab63218427056bdbfbd50c57d",
+"v": 35,
+"sim": 0.9
+},
+"papier-04": {
+"h": "5faedde4ec708249e7598608e07d838b",
+"v": 35,
+"sim": 0.78
+},
+"papier-05": {
+"h": "02a2bdcec344b3f96019c9779dba8fde",
+"v": 35,
+"sim": 0.95
+},
+"papier-06": {
+"h": "39b4a229a1b0d64f2281c53bdad84bec",
+"v": 35,
+"sim": 0.92
+},
+"papier-07": {
+"h": "f55266eb86a6ff0cf36a066d2f011a4a",
+"v": 35,
+"sim": 0.94
+},
+"papier-08": {
+"h": "da1a800cdde930a2784761c276fde971",
+"v": 35,
+"sim": 0.9
+},
+"gordel-01": {
+"h": "eb5e5ec9de2dcf0a17381f3ff8884806",
+"v": 35,
+"sim": 0.88
 }
 }
