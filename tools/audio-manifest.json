@@ -1233,5 +1233,100 @@
 "h": "eb5e5ec9de2dcf0a17381f3ff8884806",
 "v": 35,
 "sim": 0.88
+},
+"gordel-02": {
+"h": "d075095b13d641699a49dba0d5c2da32",
+"v": 36,
+"sim": 0.69
+},
+"gordel-03": {
+"h": "c7dae83d8d3019c3488dab27d122a082",
+"v": 36,
+"sim": 0.84
+},
+"gordel-04": {
+"h": "8df1bc7f6a560b523edd5fad9ae5e18f",
+"v": 36,
+"sim": 0.91
+},
+"gordel-05": {
+"h": "c6c0dbedd75c82586bc50761b939edbc",
+"v": 36,
+"sim": 0.88
+},
+"gordel-06": {
+"h": "1235ee09c12f305d540600bc87a327c5",
+"v": 36,
+"sim": 0.86
+},
+"gordel-07": {
+"h": "bb0262781a2da4b7ed41b7e58f297002",
+"v": 36,
+"sim": 0.77
+},
+"gordel-08": {
+"h": "f160ed24a480c7a7ac6db0011a4d5c62",
+"v": 36,
+"sim": 0.86
+},
+"ongeval-01": {
+"h": "74208754857fd2924260e777677907e6",
+"v": 36,
+"sim": 0.94
+},
+"ongeval-02": {
+"h": "faf75885a7bc3ff03364f34ae0ed0d0e",
+"v": 36,
+"sim": 0.87
+},
+"ongeval-03": {
+"h": "d2beaec4414dc4ad9f990963acf43a45",
+"v": 36,
+"sim": 0.84
+},
+"ongeval-04": {
+"h": "10e1fce1fc82caf2730f3c307a25bb4f",
+"v": 36,
+"sim": 0.85
+},
+"ongeval-05": {
+"h": "5ca20bf79ad1ff3b75b86844e1191727",
+"v": 36,
+"sim": 0.94
+},
+"ongeval-06": {
+"h": "1746f83f3c49488b9ee6980a0b1f79a8",
+"v": 36,
+"sim": 0.87
+},
+"ongeval-07": {
+"h": "430142f076f38ebe101c9de5dcc5cd2c",
+"v": 36,
+"sim": 0.88
+},
+"ongeval-08": {
+"h": "a86a0f40e7f8b115653c6d271ea510ef",
+"v": 36,
+"sim": 0.83
+},
+"lamp-01": {
+"h": "5c60cbde8d9029ad8a02f71b0db07023",
+"v": 36,
+"sim": 0.93
+},
+"lamp-02": {
+"h": "c23ccfd81934465e0b2bad521efdbe1e",
+"v": 36,
+"sim": 0.84
+},
+"lamp-03": {
+"h": "10e8a3d13cfa695ffc48b9d7cbf1024b",
+"v": 36,
+"sim": 0.85
+},
+"lamp-04": {
+"h": "e4e8eda7d2650e2d5c8eccd802b906c2",
+"v": 36,
+"sim": 0.84
 }
 }

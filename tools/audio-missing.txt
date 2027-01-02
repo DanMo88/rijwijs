@@ -1,23 +1,4 @@
 # cards without narration (text + timer fallback in the app)
-gordel-02
-gordel-03
-gordel-04
-gordel-05
-gordel-06
-gordel-07
-gordel-08
-ongeval-01
-ongeval-02
-ongeval-03
-ongeval-04
-ongeval-05
-ongeval-06
-ongeval-07
-ongeval-08
-lamp-01
-lamp-02
-lamp-03
-lamp-04
 lamp-05
 lamp-06
 lamp-07
@@ -60,3 +41,4 @@ waarsch-06
 waarsch-07
 aanwijs-02
 aanwijs-05
+gordel-02
